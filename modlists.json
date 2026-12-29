@@ -1,0 +1,47 @@
+[
+  {
+    "title": "I Heart Rebirth: Director's Cut (OpenMW 0.50)",
+    "description": "A lean, vanilla-faithful OpenMW 0.50 modlist uniting I Heart Vanilla: Director's Cut, Morrowind Rebirth, Tamriel Rebuilt, Project Tamriel, and Precision & Momentum true 3D physical combat - with working mainland/Vvardenfell travel and zero city-overhaul bloat.",
+    "author": "muahwii",
+    "maintainers": [
+      "github/muahwii"
+    ],
+    "game": "morrowind",
+    "official": false,
+    "tags": [
+      "OpenMW",
+      "Morrowind Rebirth",
+      "Tamriel Rebuilt",
+      "Project Tamriel",
+      "Vanilla+",
+      "3D Combat"
+    ],
+    "nsfw": false,
+    "utility_list": false,
+    "image_contains_title": true,
+    "DisplayVersionOnlyInInstallerView": false,
+    "force_down": false,
+    "links": {
+      "image": "https://githubusercontent.com",
+      "readme": "https://githubusercontent.com",
+      "download": "https://github.com",
+      "machineURL": "i_heart_rebirth",
+      "discordURL": "",
+      "websiteURL": "https://github.com",
+      "nexusCollection": null
+    },
+    "download_metadata": {
+      "Hash": "tgQWG0OL8Hw8dHxjImX5cVfjQ/aDzuIYXuhO4pTOpbk=",
+      "Size": 238761107,
+      "NumberOfArchives": 55,
+      "SizeOfArchives": 6823536312,
+      "NumberOfInstalledFiles": 78037,
+      "SizeOfInstalledFiles": 14618046239,
+      "TotalSize": 21441582551
+    },
+    "version": "1.5",
+    "dateCreated": "2026-12-26T01:19:55Z",
+    "dateUpdated": "2026-12-26T01:19:55Z",
+    "repositoryName": ""
+  }
+]
