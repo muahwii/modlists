@@ -1,7 +1,7 @@
 [
     {
         "title":  "I Heart Rebirth: Director\u0027s Cut (OpenMW)",
-        "description":  "A lean, vanilla-faithful OpenMW 0.50 modlist uniting I Heart Vanilla: Director\u0027s Cut, Morrowind Rebirth, Tamriel Rebuilt, Project Tamriel, and Precision \u0026 Momentum true 3D physical combat - with working mainland/Vvardenfell travel and zero city-overhaul bloat.",
+        "description":  "An OpenMW 0.51+ modlist combining I Heart Vanilla: Director\u0027s Cut, Morrowind Rebirth, Tamriel Rebuilt, Project Tamriel, and Precision \u0026 Momentum 3.0. Built to keep the vanilla feel intact with 3D physical combat, working travel between Vvardenfell and the mainland, and none of the heavy city overhauls.",
         "author":  "muahwii",
         "maintainers":  [
                             "github/muahwii"
@@ -30,17 +30,17 @@
                       "nexusCollection":  null
                   },
         "download_metadata":  {
-                                  "Hash":  "tgQWG0OL8Hw8dHxjImX5cVfjQ/aDzuIYXuhO4pTOpbk=",
-                                  "Size":  238761107,
-                                  "NumberOfArchives":  55,
-                                  "SizeOfArchives":  6823536312,
-                                  "NumberOfInstalledFiles":  78037,
-                                  "SizeOfInstalledFiles":  14618046239,
-                                  "TotalSize":  21441582551
+                                  "Hash":  "YQErGh9hbUFK2hOP2H9pJ0ZPOEl/QZvkWCXNqsvmwzU=",
+                                  "Size":  238820532,
+                                  "NumberOfArchives":  59,
+                                  "SizeOfArchives":  6824649051,
+                                  "NumberOfInstalledFiles":  77088,
+                                  "SizeOfInstalledFiles":  14620996090,
+                                  "TotalSize":  21445645141
                               },
         "version":  "1.5",
         "dateCreated":  "2026-12-26T01:19:55Z",
-        "dateUpdated":  "2026-12-26T01:19:55Z",
+        "dateUpdated":  "2026-12-30T13:24:46Z",
         "repositoryName":  ""
     }
 ]
