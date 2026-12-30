@@ -23,7 +23,7 @@
         "links":  {
                       "image":  "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
                       "readme":  "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
-                      "download":  "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v1.5/I.Heart.Rebirth.wabbajack",
+                      "download":  "https://github.com",
                       "machineURL":  "i_heart_rebirth",
                       "discordURL":  "",
                       "websiteURL":  "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut",
@@ -38,9 +38,9 @@
                                   "SizeOfInstalledFiles":  14620996090,
                                   "TotalSize":  21445645141
                               },
-        "version":  "1.5",
+        "version":  "1.6",
         "dateCreated":  "2026-12-26T01:19:55Z",
-        "dateUpdated":  "2026-12-30T13:24:46Z",
+        "dateUpdated":  "2026-12-30T13:25:44Z",
         "repositoryName":  ""
     }
 ]
