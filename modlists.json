@@ -23,24 +23,24 @@
         "links":  {
                       "image":  "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
                       "readme":  "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
-                      "download":  "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.7/I.Heart.Rebirth.wabbajack",
+                      "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.8/I.Heart.Rebirth.wabbajack",
                       "machineURL":  "i_heart_rebirth",
                       "discordURL":  "",
                       "websiteURL":  "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut",
                       "nexusCollection":  null
                   },
         "download_metadata":  {
-                                  "Hash":  "2QJaX2xCVDNWmDMRLLcCPC77EF5cD7BcBiWK7Z6Oqg8=",
-                                  "Size":  238821036,
-                                  "NumberOfArchives":  59,
-                                  "SizeOfArchives":  6823112169,
-                                  "NumberOfInstalledFiles":  77099,
-                                  "SizeOfInstalledFiles":  14620597242,
-                                  "TotalSize":  21443709411
+                                  "Hash": "UcuyJV6lWFQ=",
+                                  "Size": 3810630,
+                                  "NumberOfArchives": 59,
+                                  "SizeOfArchives": 6799838272,
+                                  "NumberOfInstalledFiles": 77113,
+                                  "SizeOfInstalledFiles": 14623285870,
+                                  "TotalSize": 21423124142
                               },
-        "version":  "0.1.7",
+        "version": "0.1.8",
         "dateCreated":  "2026-12-26T01:19:55Z",
-        "dateUpdated":  "2026-12-30T14:12:27Z",
+        "dateUpdated": "2026-12-31T19:29:13Z",
         "repositoryName":  ""
     }
 ]
