@@ -23,24 +23,24 @@
         "links": {
             "image": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
             "readme": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
-            "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.10/I.Heart.Rebirth.wabbajack",
+            "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.11/I.Heart.Rebirth.wabbajack",
             "machineURL": "i_heart_rebirth",
             "discordURL": "",
             "websiteURL": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut",
             "nexusCollection": null
         },
         "download_metadata": {
-            "Hash": "UY79S/OJPTc=",
-            "Size": 4211212,
-            "NumberOfArchives": 63,
-            "SizeOfArchives": 11908394176,
-            "NumberOfInstalledFiles": 92009,
-            "SizeOfInstalledFiles": 23355338912,
-            "TotalSize": 35263733088
+            "Hash": "qa7JE+dcO8U=",
+            "Size": 4594755,
+            "NumberOfArchives": 66,
+            "SizeOfArchives": 15933628073,
+            "NumberOfInstalledFiles": 107168,
+            "SizeOfInstalledFiles": 28877369085,
+            "TotalSize": 44810997158
         },
-        "version": "0.1.10",
+        "version": "0.1.11",
         "dateCreated": "2026-12-26T01:19:55Z",
-        "dateUpdated": "2027-01-01T03:39:30Z",
+        "dateUpdated": "2027-01-01T03:53:47Z",
         "repositoryName": ""
     }
 ]
