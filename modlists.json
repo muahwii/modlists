@@ -30,17 +30,17 @@
             "nexusCollection": null
         },
         "download_metadata": {
-            "Hash": "UcuyJV6lWFQ=",
-            "Size": 3810630,
-            "NumberOfArchives": 59,
-            "SizeOfArchives": 6799838272,
-            "NumberOfInstalledFiles": 77113,
-            "SizeOfInstalledFiles": 14623285870,
-            "TotalSize": 21423124142
+            "Hash": "UY79S/OJPTc=",
+            "Size": 4211212,
+            "NumberOfArchives": 63,
+            "SizeOfArchives": 11908394176,
+            "NumberOfInstalledFiles": 92009,
+            "SizeOfInstalledFiles": 23355338912,
+            "TotalSize": 35263733088
         },
         "version": "0.1.9",
         "dateCreated": "2026-12-26T01:19:55Z",
-        "dateUpdated": "2027-01-01T02:17:10Z",
+        "dateUpdated": "2027-01-01T03:29:46Z",
         "repositoryName": ""
     }
 ]
