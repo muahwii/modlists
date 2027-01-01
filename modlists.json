@@ -1,46 +1,47 @@
 [
-    {
-        "title": "I Heart Rebirth: Director's Cut (OpenMW)",
-        "description": "An OpenMW 0.51+ modlist combining I Heart Vanilla: Director's Cut, Morrowind Rebirth, Tamriel Rebuilt, Project Tamriel, and Precision & Momentum 3.0. Built to keep the vanilla feel intact with 3D physical combat, working travel between Vvardenfell and the mainland, and none of the heavy city overhauls.",
-        "author": "muahwii",
-        "maintainers": [
-            "github/muahwii"
-        ],
-        "game": "morrowind",
-        "official": false,
-        "tags": [
-            "Vanilla+",
-            "Combat Overhaul",
-            "SFW",
-            "Steam",
-            "GOG"
-        ],
-        "nsfw": false,
-        "utility_list": false,
-        "image_contains_title": true,
-        "DisplayVersionOnlyInInstallerView": false,
-        "force_down": false,
-        "links": {
-            "image": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
-            "readme": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
-            "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.11/I.Heart.Rebirth.wabbajack",
-            "machineURL": "i_heart_rebirth",
-            "discordURL": "",
-            "websiteURL": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut",
-            "nexusCollection": null
-        },
-        "download_metadata": {
-            "Hash": "qa7JE+dcO8U=",
-            "Size": 4594755,
-            "NumberOfArchives": 66,
-            "SizeOfArchives": 15933628073,
-            "NumberOfInstalledFiles": 107168,
-            "SizeOfInstalledFiles": 28877369085,
-            "TotalSize": 44810997158
-        },
-        "version": "0.1.11",
-        "dateCreated": "2026-12-26T01:19:55Z",
-        "dateUpdated": "2027-01-01T03:53:47Z",
-        "repositoryName": ""
-    }
+  {
+    "title": "I Heart Rebirth: Director's Cut (OpenMW)",
+    "description": "An OpenMW 0.51+ modlist uniting I Heart Vanilla: Director's Cut, Morrowind Rebirth, Tamriel Rebuilt, Project Tamriel, Precision & Momentum 3.0, AURA OpenMW, and Better Waterfalls - with full mainland/Vvardenfell travel and zero city-overhaul bloat.",
+    "author": "muahwii",
+    "maintainers": [
+      "github/muahwii"
+    ],
+    "game": "morrowind",
+    "official": false,
+    "tags": [
+      "OpenMW",
+      "Morrowind Rebirth",
+      "Tamriel Rebuilt",
+      "Project Tamriel",
+      "Vanilla+",
+      "3D Combat"
+    ],
+    "nsfw": false,
+    "utility_list": false,
+    "image_contains_title": true,
+    "DisplayVersionOnlyInInstallerView": false,
+    "force_down": false,
+    "links": {
+      "image": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
+      "readme": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
+      "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.2.0/I.Heart.Rebirth.wabbajack",
+      "machineURL": "i_heart_rebirth",
+      "discordURL": "",
+      "websiteURL": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut",
+      "nexusCollection": null
+    },
+    "download_metadata": {
+      "Hash": "Jk9qpVHVnO6ElPMHZeqzU8YdCxfqXy2XgH82WMBK3Nw=",
+      "Size": 4615218,
+      "NumberOfArchives": 69,
+      "SizeOfArchives": 17194301863,
+      "NumberOfInstalledFiles": 107673,
+      "SizeOfInstalledFiles": 31479558936,
+      "TotalSize": 48673860799
+    },
+    "version": "0.2.0",
+    "dateCreated": "2026-12-26T01:19:55Z",
+    "dateUpdated": "2027-01-01T19:13:48Z",
+    "repositoryName": ""
+  }
 ]
