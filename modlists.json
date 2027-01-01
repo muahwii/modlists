@@ -21,8 +21,8 @@
         "DisplayVersionOnlyInInstallerView": false,
         "force_down": false,
         "links": {
-            "image": "https://githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
-            "readme": "https://githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
+            "image": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
+            "readme": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
             "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.10/I.Heart.Rebirth.wabbajack",
             "machineURL": "i_heart_rebirth",
             "discordURL": "",
