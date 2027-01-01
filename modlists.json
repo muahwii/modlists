@@ -1,46 +1,46 @@
 [
     {
-        "title":  "I Heart Rebirth: Director\u0027s Cut (OpenMW)",
-        "description":  "An OpenMW 0.51+ modlist combining I Heart Vanilla: Director\u0027s Cut, Morrowind Rebirth, Tamriel Rebuilt, Project Tamriel, and Precision \u0026 Momentum 3.0. Built to keep the vanilla feel intact with 3D physical combat, working travel between Vvardenfell and the mainland, and none of the heavy city overhauls.",
-        "author":  "muahwii",
-        "maintainers":  [
-                            "github/muahwii"
-                        ],
-        "game":  "morrowind",
-        "official":  false,
-        "tags":  [
-                     "Vanilla+",
-                     "Combat Overhaul",
-                     "SFW",
-                     "Steam",
-                     "GOG"
-                 ],
-        "nsfw":  false,
-        "utility_list":  false,
-        "image_contains_title":  true,
-        "DisplayVersionOnlyInInstallerView":  false,
-        "force_down":  false,
-        "links":  {
-                      "image":  "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
-                      "readme":  "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
-                      "download": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.8/I.Heart.Rebirth.wabbajack",
-                      "machineURL":  "i_heart_rebirth",
-                      "discordURL":  "",
-                      "websiteURL":  "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut",
-                      "nexusCollection":  null
-                  },
-        "download_metadata":  {
-                                  "Hash": "UcuyJV6lWFQ=",
-                                  "Size": 3810630,
-                                  "NumberOfArchives": 59,
-                                  "SizeOfArchives": 6799838272,
-                                  "NumberOfInstalledFiles": 77113,
-                                  "SizeOfInstalledFiles": 14623285870,
-                                  "TotalSize": 21423124142
-                              },
-        "version": "0.1.8",
-        "dateCreated":  "2026-12-26T01:19:55Z",
-        "dateUpdated": "2026-12-31T19:29:13Z",
-        "repositoryName":  ""
+        "title": "I Heart Rebirth: Director's Cut (OpenMW)",
+        "description": "An OpenMW 0.51+ modlist combining I Heart Vanilla: Director's Cut, Morrowind Rebirth, Tamriel Rebuilt, Project Tamriel, and Precision & Momentum 3.0. Built to keep the vanilla feel intact with 3D physical combat, working travel between Vvardenfell and the mainland, and none of the heavy city overhauls.",
+        "author": "muahwii",
+        "maintainers": [
+            "github/muahwii"
+        ],
+        "game": "morrowind",
+        "official": false,
+        "tags": [
+            "Vanilla+",
+            "Combat Overhaul",
+            "SFW",
+            "Steam",
+            "GOG"
+        ],
+        "nsfw": false,
+        "utility_list": false,
+        "image_contains_title": true,
+        "DisplayVersionOnlyInInstallerView": false,
+        "force_down": false,
+        "links": {
+            "image": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/card_large.webp",
+            "readme": "https://raw.githubusercontent.com/muahwii/I-Heart-Rebirth-Directors-Cut/main/README.md",
+            "download": "https://github.commuahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.9/I.Heart.Rebirth.wabbajack",
+            "machineURL": "i_heart_rebirth",
+            "discordURL": "",
+            "websiteURL": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut",
+            "nexusCollection": null
+        },
+        "download_metadata": {
+            "Hash": "UcuyJV6lWFQ=",
+            "Size": 3810630,
+            "NumberOfArchives": 59,
+            "SizeOfArchives": 6799838272,
+            "NumberOfInstalledFiles": 77113,
+            "SizeOfInstalledFiles": 14623285870,
+            "TotalSize": 21423124142
+        },
+        "version": "0.1.9",
+        "dateCreated": "2026-12-26T01:19:55Z",
+        "dateUpdated": "2027-01-01T02:17:10Z",
+        "repositoryName": ""
     }
 ]
